@@ -11,7 +11,7 @@ PC Build
 
 Oculus Build
 
-Here's what the Tensile Room looks like
-![](https://github.com/CSLagomorph/VR-ENGR-EDU/blob/master/tensile%20room.png)
-
 VR Build (All VR but Oculus)
+
+Here's what the Tensile Room looks like:
+![](https://github.com/CSLagomorph/VR-ENGR-EDU/blob/master/tensile%20room.png)
