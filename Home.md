@@ -13,5 +13,5 @@ Oculus Build
 
 VR Build (All VR but Oculus)
 
-Here's what the Tensile Room looks like:
+Here's a look at the room that you'll be giving feedback on.
 ![](https://github.com/CSLagomorph/VR-ENGR-EDU/blob/master/tensile%20room.png)
