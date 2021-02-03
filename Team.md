@@ -4,4 +4,7 @@ Current Team Members
 * Matthew: EvCC Faculty advisor. Owns many rabbits and speaks Lagomorphish.
 
 Former Team Members
-
+* Megan:
+* Quan:
+* Daria:
+* Marc:
