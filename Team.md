@@ -5,6 +5,6 @@ Current Team Members
 
 Former Team Members
 * Megan: I'm Megan, and I majored in Comp Sci at UWB. For this project I was the project manager and kept track of team progress through trello boards and gantt charts.
-* Quan: I'm a UWB graduate with a major in Computer Science.
-* Daria:
-* Marc:
+* Quan: I'm a UWB graduate with a major in Computer Science. I developed part of the environment and integrated a physics framework with the Unity physics engine.
+* Daria: I graduated from UWB with a major in computer science. My contribution was creating a database that stores everything in the AWS cloud.
+* Marc: I am a graduate with a major in CS. I created the UI system, VR movement, a physics problem toolkit, and I also developed a system that makes cross-platform input simple.
