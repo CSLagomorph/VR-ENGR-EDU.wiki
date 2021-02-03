@@ -4,7 +4,7 @@ Current Team Members
 * Matthew: EvCC Faculty advisor. Owns many rabbits and speaks Lagomorphish.
 
 Former Team Members
-* Megan:
-* Quan:
+* Megan: I'm Megan, and I majored in Comp Sci at UWB. For this project I was the project manager and kept track of team progress through trello boards and gantt charts.
+* Quan: I'm a UWB graduate with a major in Computer Science.
 * Daria:
 * Marc:
