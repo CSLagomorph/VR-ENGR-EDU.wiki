@@ -1,4 +1,6 @@
-![](https://github.com/CSLagomorph/VR-ENGR-EDU/blob/master/Figures/logo_rabbit.jpg =50x50)
+<img src="https://github.com/CSLagomorph/VR-ENGR-EDU/blob/master/Figures/logo_rabbit.jpg" width="50" height="50" />
+
+
 Welcome to the VR-ENGR-EDU wiki!
 
 VR Engineering Education is an application that replaces the need for buying and storing physical models by replicating said models within the virtual space. This also allows for remote learning, so even if a class period is missed, the student can still go over the class agenda. The application is tailored for engineering students, with the hope that by interacting with physics concepts and simulations, there would be an improvement in students' problems solving skills and understanding of physics in 3D space.
