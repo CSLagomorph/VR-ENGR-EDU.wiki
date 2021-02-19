@@ -7,7 +7,7 @@ VR Engineering Education is an application that replaces the need for buying and
 
 [Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSeVWY0MYDLQuxvJ8K1T2Rj6p26mj1ybtHSgI1wNGC4udiSEoA/viewform?usp=sf_link)
 
-[EXE File](https://github.com/CSLagomorph/VR-ENGR-EDU/blob/master/PC_2_17_21.zip)
+[EXE File](https://github.com/CSLagomorph/VR-ENGR-EDU/blob/master/PC_2_19_21.zip)
 
 [APK File](https://github.com/CSLagomorph/VR-ENGR-EDU/blob/master/2.19.21_build.apk)
 
