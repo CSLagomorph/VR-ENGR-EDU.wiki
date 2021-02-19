@@ -1,4 +1,4 @@
-<img src="https://github.com/CSLagomorph/VR-ENGR-EDU/blob/master/Figures/logo_rabbit.jpg" width="50" height="50" />
+<img src="https://github.com/CSLagomorph/VR-ENGR-EDU/blob/master/Figures/logo_rabbit.jpg" width="70" height="70" />
 
 
 Welcome to the VR-ENGR-EDU wiki!
