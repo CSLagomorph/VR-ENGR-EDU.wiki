@@ -20,5 +20,5 @@ Here's a look at the room that you'll be giving feedback on.
 ![](https://github.com/CSLagomorph/VR-ENGR-EDU/blob/master/tensile%20room.png)
 
 
-##Spring 2020 UW Bothell CSS Colloquium 
+###Spring 2020 UW Bothell CSS Colloquium 
 Virtual Poster Session for Dr. Parsons' [Project Teams](https://hubs.mozilla.com/Nu8Q3ou/uwb-css-colloquium).
