@@ -7,11 +7,9 @@ VR Engineering Education is an application that replaces the need for buying and
 
 [Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSeVWY0MYDLQuxvJ8K1T2Rj6p26mj1ybtHSgI1wNGC4udiSEoA/viewform?usp=sf_link)
 
-[PC Build](https://github.com/CSLagomorph/VR-ENGR-EDU/blob/master/PC_2_17_21.zip)
+[EXE File](https://github.com/CSLagomorph/VR-ENGR-EDU/blob/master/PC_2_17_21.zip)
 
-[Oculus Build](https://github.com/CSLagomorph/VR-ENGR-EDU/blob/master/2.17.21_build.apk)
-
-VR Build (All VR but Oculus)
+[APK File]()
 
 Here's a look at the room that you'll be giving feedback on.
 ![](https://github.com/CSLagomorph/VR-ENGR-EDU/blob/master/tensile%20room.png)
